@@ -44,7 +44,7 @@ const server = new McpServer({ name: 'tierclip', version: '1.0.0' });
 
 server.registerTool('search_backgrounds', {
   title: 'Search backgrounds',
-  description: 'Find vertical 1080x1920 background videos from Tierclip: gameplay, physics simulations, slime, kinetic sand, hydraulic press, marble runs, cleaning and crafts. Returns ids for download_background and short previews. Without a query it lists the categories.',
+  description: 'Find vertical background videos from Tierclip: gameplay, physics simulations, slime, kinetic sand, hydraulic press, marble runs, cleaning and crafts. Returns ids for download_background and short previews. Without a query it lists the categories.',
   inputSchema: {
     query: z.string().optional().describe('English words, for example "marble", "subway", "kinetic sand"'),
     category: z.string().optional().describe('Category name or part of it, for example "Minecraft"'),

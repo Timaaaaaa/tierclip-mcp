@@ -1,6 +1,6 @@
 # Tierclip MCP
 
-Let your AI assistant find satisfying background videos and save them to your computer. Gameplay, physics simulations, slime, kinetic sand, marble runs, cleaning and crafts: all vertical, 1080 × 1920, ready to go under your clip in Shorts, TikTok and Reels.
+Let your AI assistant find satisfying background videos and save them to your computer. Gameplay, physics simulations, slime, kinetic sand, marble runs, cleaning and crafts: all vertical, ready to go under your clip in Shorts, TikTok and Reels.
 
 Works with Claude Code, Claude Desktop, Cursor and any other app that supports [MCP](https://modelcontextprotocol.io).
 
@@ -9,7 +9,7 @@ Works with Claude Code, Claude Desktop, Cursor and any other app that supports [
 | | Without a key | With [Tierclip Lifetime](https://tierclip.com/#pricing) |
 |---|---|---|
 | Search the whole library and watch previews | yes | yes |
-| Download videos | 1 sample: a simulation by [@sim.vid.first](https://www.instagram.com/sim.vid.first/) | 10 a day, any of them |
+| Download videos (MP4, mostly 1080 × 1920; simulations are 720 px wide) | 1 sample: a simulation by [@sim.vid.first](https://www.instagram.com/sim.vid.first/) | 10 a day, any of them |
 
 The daily limit resets at 00:00 UTC. Downloading the same video again on the same day doesn’t count twice.
 
