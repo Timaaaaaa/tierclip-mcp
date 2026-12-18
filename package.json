@@ -1,0 +1,39 @@
+{
+  "name": "tierclip-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for Tierclip: let your AI assistant find and download satisfying background videos for Shorts, TikTok and Reels",
+  "type": "module",
+  "bin": {
+    "tierclip-mcp": "index.js"
+  },
+  "files": [
+    "index.js"
+  ],
+  "scripts": {
+    "test": "node test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "zod": "^4.6.7"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Timaaaaaa/tierclip-mcp.git"
+  },
+  "homepage": "https://tierclip.com",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "video",
+    "shorts",
+    "tiktok",
+    "reels",
+    "gameplay",
+    "background-video"
+  ],
+  "license": "MIT"
+}
